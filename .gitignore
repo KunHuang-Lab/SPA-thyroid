@@ -1,0 +1,28 @@
+# Regenerated outputs and local settings
+/reproduced/
+.Renviron
+.Rprofile
+.RDataTmp
+.env
+.env.*
+*.log
+
+# R / RStudio temporary files
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+*.Rproj
+Rplots.pdf
+
+# OS & Office temporary files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.bak
+
+# Python temporary files
+__pycache__/
+*.py[cod]
