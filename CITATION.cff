@@ -1,0 +1,52 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript and acknowledge the source databases when using these analyses."
+title: "SPA-thyroid: Network toxicology of synthetic phenolic antioxidants and thyroid function"
+type: software
+version: "1.0.0"
+repository-code: "https://github.com/KunHuang-Lab/SPA-thyroid"
+url: "https://github.com/KunHuang-Lab/SPA-thyroid"
+keywords:
+  - network toxicology
+  - synthetic phenolic antioxidants
+  - thyroid function
+  - gene set enrichment
+  - protein interaction networks
+authors:
+  - family-names: Huang
+    given-names: Kun
+  - family-names: Huang
+    given-names: Rongchuan
+  - family-names: Hu
+    given-names: Shuoshuo
+  - family-names: Zhou
+    given-names: Yilin
+  - family-names: Yang
+    given-names: Liangle
+  - family-names: Huo
+    given-names: Wenqian
+  - family-names: Mao
+    given-names: Zhenxing
+  - family-names: Zhang
+    given-names: Xiaomin
+license: MIT
+preferred-citation:
+  type: article
+  title: "Association between synthetic phenolic antioxidants and thyroid function in children: Integration of metabolomics and network toxicology analysis"
+  journal: "Environmental Science & Technology"
+  authors:
+    - family-names: Huang
+      given-names: Kun
+    - family-names: Huang
+      given-names: Rongchuan
+    - family-names: Hu
+      given-names: Shuoshuo
+    - family-names: Zhou
+      given-names: Yilin
+    - family-names: Yang
+      given-names: Liangle
+    - family-names: Huo
+      given-names: Wenqian
+    - family-names: Mao
+      given-names: Zhenxing
+    - family-names: Zhang
+      given-names: Xiaomin

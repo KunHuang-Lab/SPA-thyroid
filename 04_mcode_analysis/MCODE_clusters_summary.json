@@ -1,0 +1,53 @@
+{
+  "cytoscape_version": "3.10.3",
+  "mcode_version": "2.0.3",
+  "source_network": "02_ppi_network/string_interactions_short.tsv",
+  "parameters": {
+    "degreeCutoff": 2,
+    "nodeScoreCutoff": 0.02,
+    "kCore": 2,
+    "maxDepthFromStart": 100,
+    "haircut": true,
+    "fluff": false,
+    "fluffNodeDensityCutoff": 0.1,
+    "includeLoops": false,
+    "scope": "NETWORK"
+  },
+  "clusters": [
+    {
+      "rank": 1,
+      "name": "Cluster 1",
+      "score": 10.0,
+      "seed_gene": "TP53",
+      "node_count": 10,
+      "genes": [
+        "CASP3",
+        "HMOX1",
+        "IL6",
+        "JUN",
+        "MAPK3",
+        "NFE2L2",
+        "NFKB1",
+        "PTGS2",
+        "TNF",
+        "TP53"
+      ]
+    },
+    {
+      "rank": 2,
+      "name": "Cluster 2",
+      "score": 3.0,
+      "seed_gene": "SOD1",
+      "node_count": 5,
+      "genes": [
+        "EGFR",
+        "FOS",
+        "MAPK14",
+        "NQO1",
+        "SOD1"
+      ]
+    }
+  ],
+  "session_network_suid": 3678,
+  "unclustered_count": 17
+}

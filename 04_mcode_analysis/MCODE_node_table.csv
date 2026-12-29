@@ -1,0 +1,33 @@
+Gene_Symbol,MCODE_Cluster,MCODE_Node_Status,MCODE_Score
+CASP3,Cluster 1,Clustered,12.35
+HMOX1,Cluster 1,Clustered,12.35
+IL6,Cluster 1,Clustered,12.35
+JUN,Cluster 1,Clustered,12.35
+MAPK3,Cluster 1,Clustered,12.35
+NFE2L2,Cluster 1,Clustered,12.35
+NFKB1,Cluster 1,Clustered,12.35
+PTGS2,Cluster 1,Clustered,12.35
+TNF,Cluster 1,Clustered,12.35
+TP53,Cluster 1,Seed,12.35
+EGFR,Cluster 2,Clustered,12.0
+FOS,Cluster 2,Clustered,12.0
+MAPK14,Cluster 2,Clustered,12.0
+NQO1,Cluster 2,Clustered,12.0
+SOD1,Cluster 2,Seed,12.0
+SOD2,None,Unclustered,11.542857142857143
+GCLC,None,Unclustered,11.0
+FAS,None,Unclustered,8.0
+CASP7,None,Unclustered,7.822222222222222
+SOD3,None,Unclustered,6.0
+SLC7A11,None,Unclustered,5.785714285714286
+UGT1A1,None,Unclustered,5.5
+NR1I2,None,Unclustered,5.0
+UGT1A6,None,Unclustered,4.761904761904762
+ABCC2,None,Unclustered,4.0
+NR1I3,None,Unclustered,3.7333333333333334
+CAT,None,Unclustered,2.7
+CBR1,None,Unclustered,2.4000000000000004
+EPHX2,None,Unclustered,2.0
+SESN2,None,Unclustered,2.0
+TFF1,None,Unclustered,2.0
+CA2,None,Unclustered,0.0
